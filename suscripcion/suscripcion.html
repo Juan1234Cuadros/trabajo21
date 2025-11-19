@@ -1,0 +1,68 @@
+<div class="contaner">
+    <div class="row">
+        <label for="suscripcion">selecione el plan que mas le interese</label>
+        <select id="suscripcion" [(ngModel)]="planS">
+
+            <option value="basico">basico</option>
+            <option value="estandar">estandar</option>
+            <option value="premium">premium</option>
+
+        </select>
+    </div>
+    <hr>
+    <div class="card" style="width: 18rem;">
+        <div class="card-body">
+            <div [ngSwitch]="planS">
+                <span *ngSwitchCase="'basico'">
+                    <div class="container ">
+                        <div class="row">
+                            <p>Plan Basico</p>
+
+                            <ul>
+                                <li>Acceso a contenido limitado</li>
+                                <li>Resolucion estandar</li>
+                                <li>Soporte por correo electronico</li>
+                                <br>
+
+                                <li>Precio: $50.000/mes</li>
+                            </ul>
+                        </div>
+                    </div>
+                </span>
+
+                <span *ngSwitchCase="'estandar'">
+                    <div class="container2 ">
+                        <div class="row">
+                            <p>Plan Basico</p>
+
+                            <ul>
+                                <li>Acceso a todo el contenido</li>
+                                <li>Resolucion HD</li>
+                                <li>Soporte por chat en vivo</li>
+                                <br>
+
+                                <li>Precio: $80.000/mes</li>
+                            </ul>
+                        </div>
+                    </div>
+                </span>
+                <span *ngSwitchCase="'premium'">
+                    <div class="container3 ">
+                        <div class="row">
+                            <p>Plan Premium</p>
+
+                            <ul>
+                                <li>Acceso a todo el contenido</li>
+                                <li>Resolucion 4K</li>
+                                <li>Soporte prioritario 24/7</li>
+                                <br>
+
+                                <li>Precio: $120.000/mes</li>
+                            </ul>
+                        </div>
+                    </div>
+                </span>
+
+            </div>
+        </div>
+    </div>

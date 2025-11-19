@@ -1,0 +1,22 @@
+<div class="container">
+    <div class="row">
+        <div class="col">
+            <input type="text" placeholder="ingrese la temperactura actual" #inputDia>
+            <button (click)="dia(inputDia.value)">Verificar Dia</button>
+
+        </div>
+        {{temp}}
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div [ngSwitch]="temp">
+                        <span *ngSwitchCase="'caliente'">el dia de hoy esta demaciado caliente</span>
+                        <span *ngSwitchCase="'templado'">hoy esta muy normalito el dia</span>
+                        <span *ngSwitchCase="'frio'">que frio tan *#*#</span>
+                        <span *ngSwitchDefault>Dia no valido</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

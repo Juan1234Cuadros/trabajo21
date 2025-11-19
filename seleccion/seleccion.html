@@ -1,0 +1,20 @@
+<div class="card">
+  <div class="container">
+    <div class="row">
+      <label for="rol">👤 Selecciona un rol</label>
+      <select name="rol" id="rol" [(ngModel)]="seleccionS">
+        <option value="A">Administrador</option>
+        <option value="B">Editor</option>
+        <option value="C">Lector</option>
+      </select>
+    </div>
+    <div class="row">
+      <div [ngSwitch]="seleccionS">
+        <div *ngSwitchCase="'A'">Acceso completo a todas las funciones.</div>
+        <div *ngSwitchCase="'B'">Puede editar contenido, pero no gestionar usuarios.</div>
+        <div *ngSwitchCase="'C'">Solo puede ver contenido.</div>
+        <span *ngSwitchDefault>Revise lo que seleccionó.</span>
+      </div>
+    </div>
+  </div>
+</div>

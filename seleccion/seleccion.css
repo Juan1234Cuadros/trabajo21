@@ -1,0 +1,58 @@
+body {
+    background-color: #1e1e2f;
+
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+  max-width: 460px;
+  margin: 60px auto;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  padding: 30px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #2c3e50;
+  font-size: 15px;
+}
+
+select {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: #fdfdfd;
+  transition: border-color 0.3s ease;
+}
+
+select:focus {
+  border-color: #66b3ff;
+  outline: none;
+  box-shadow: 0 0 6px rgba(102, 179, 255, 0.4);
+}
+
+div[ngSwitch] > div,
+div[ngSwitch] > span {
+  padding: 12px 14px;
+  background-color: #e6f7ff;
+  border-left: 5px solid #66b3ff;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #34495e;
+  animation: fadeIn 0.4s ease-in-out;
+}
